@@ -59,7 +59,7 @@ The goal is to develop strong practical knowledge of Machine Learning through ha
 
 | No. | Project | Main Concepts | Status |
 |---|---|---|---|
-| 01 | House Price Prediction | Simple Linear Regression, EDA | 🔄 Planned |
+| 01 | House Price Prediction | Simple Linear Regression, EDA | ✅ Completed |
 | 02 | Student Performance Prediction | Multiple Linear Regression, Feature Engineering | 🔄 Planned |
 
 ### Phase 2: Classification Algorithms
