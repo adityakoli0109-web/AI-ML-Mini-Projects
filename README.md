@@ -52,180 +52,47 @@ The goal is to develop strong practical knowledge of Machine Learning through ha
 | Streamlit | Model Deployment |
 
 ---
-📂 Project Roadmap
+## 📂 Project Roadmap
 
-Phase 1: Regression and Predictive Modeling
+### Phase 1: Regression and Predictive Modeling
 
-No.
+| No. | Project Name | Main Concepts | Status |
+|:---:|---|---|:---:|
+| 01 | House Price Prediction | Simple Linear Regression, EDA | ✅ Completed |
+| 02 | [Student Performance Prediction](02-Student-Performance-Prediction/README.md) | Regression, Decision Trees, Random Forest, Gradient Boosting, Feature Engineering | ✅ Completed |
 
-Project
+### Phase 2: Classification Algorithms
 
-Main Concepts
+| No. | Project Name | Main Concepts | Status |
+|:---:|---|---|:---:|
+| 03 | Diabetes Prediction | Logistic Regression, Classification Metrics | 🔄 Planned |
+| 04 | Loan Approval Prediction | Decision Tree, Random Forest | 🔄 Planned |
+| 05 | Mobile Price Range Prediction | Multi-class Classification | 🔄 Planned |
 
-Repository / Folder
+### Phase 3: Natural Language Processing
 
-Status
+| No. | Project Name | Main Concepts | Status |
+|:---:|---|---|:---:|
+| 06 | Email Spam Detection | NLP, Text Preprocessing, Naive Bayes, TF-IDF | 🔄 Planned |
 
-01
+### Phase 4: Unsupervised Learning
 
-House Price Prediction
+| No. | Project Name | Main Concepts | Status |
+|:---:|---|---|:---:|
+| 07 | Customer Segmentation | K-Means Clustering, Unsupervised Learning | 🔄 Planned |
 
-Simple Linear Regression, EDA
+### Phase 5: Recommendation Systems
 
-01-House-Price-Prediction
+| No. | Project Name | Main Concepts | Status |
+|:---:|---|---|:---:|
+| 08 | Movie Recommendation System | Content-Based Filtering, Recommendation Algorithms | 🔄 Planned |
 
-✅ Completed
+### Phase 6: Advanced Machine Learning Applications
 
-02
-
-Student Performance Prediction
-
-Regression, Decision Trees, Random Forest, Gradient Boosting, Feature Engineering
-
-02-Student-Performance-Prediction
-
-✅ Completed
-
-Phase 2: Classification Algorithms
-
-No.
-
-Project
-
-Main Concepts
-
-Repository / Folder
-
-Status
-
-03
-
-Diabetes Prediction
-
-Logistic Regression, Classification Metrics
-
-03-Diabetes-Prediction
-
-🔄 Planned
-
-04
-
-Loan Approval Prediction
-
-Decision Tree, Random Forest
-
-04-Loan-Approval-Prediction
-
-🔄 Planned
-
-05
-
-Mobile Price Range Prediction
-
-Multi-class Classification
-
-05-Mobile-Price-Prediction
-
-🔄 Planned
-
-Phase 3: Natural Language Processing
-
-No.
-
-Project
-
-Main Concepts
-
-Repository / Folder
-
-Status
-
-06
-
-Email Spam Detection
-
-NLP, Text Preprocessing, Naive Bayes, TF-IDF
-
-06-Email-Spam-Detection
-
-🔄 Planned
-
-Phase 4: Unsupervised Learning
-
-No.
-
-Project
-
-Main Concepts
-
-Repository / Folder
-
-Status
-
-07
-
-Customer Segmentation
-
-K-Means Clustering, Unsupervised Learning
-
-07-Customer-Segmentation
-
-🔄 Planned
-
-Phase 5: Recommendation Systems
-
-No.
-
-Project
-
-Main Concepts
-
-Repository / Folder
-
-Status
-
-08
-
-Movie Recommendation System
-
-Content-Based Filtering, Recommendation Algorithms
-
-08-Movie-Recommendation-System
-
-🔄 Planned
-
-Phase 6: Advanced Machine Learning Applications
-
-No.
-
-Project
-
-Main Concepts
-
-Repository / Folder
-
-Status
-
-09
-
-Sales Forecasting System
-
-Time Series Analysis, Forecasting
-
-09-Sales-Forecasting
-
-🔄 Planned
-
-10
-
-Credit Card Fraud Detection
-
-Anomaly Detection, Imbalanced Data
-
-10-Credit-Card-Fraud-Detection
-
-🔄 Planned
-
+| No. | Project Name | Main Concepts | Status |
+|:---:|---|---|:---:|
+| 09 | Sales Forecasting System | Time Series Analysis, Forecasting | 🔄 Planned |
+| 10 | Credit Card Fraud Detection | Anomaly Detection, Imbalanced Data | 🔄 Planned |
 ---
 
 ## 📚 Machine Learning Concepts Covered
