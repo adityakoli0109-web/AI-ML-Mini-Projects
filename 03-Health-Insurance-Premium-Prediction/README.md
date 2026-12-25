@@ -1,109 +1,175 @@
-# Health Insurance Premium Prediction
+# 🩺 Health Insurance Premium Prediction
 
-A beginner-to-intermediate machine learning project that estimates an illustrative health-insurance premium from customer and plan information.
+A Machine Learning project that predicts illustrative health insurance premiums based on customer information and insurance plan details.
 
-> **Important:** The included dataset is synthetic and generated for learning. It is not real customer data and does not represent actual insurer pricing, underwriting rules, medical advice, or a quote. Treat predictions as educational estimates only.
+This project demonstrates the complete Machine Learning workflow, including data understanding, exploratory data analysis, data cleaning, feature engineering, model training, evaluation and deployment using Streamlit.
 
-## Project structure
+> **Disclaimer:** This project uses synthetic educational data. Predictions are illustrative estimates only and must not be considered actual insurance quotes, financial advice, medical advice or real-world underwriting decisions.
+
+## 🚀 Live Demo
+
+**Try the deployed application:**
+
+[Health Insurance Premium Predictor](https://health-insurance-premium-predictors.streamlit.app/)
+
+Explore the application by entering customer and insurance plan information to generate an estimated premium.
+
+## ✨ Project Features
+
+- Exploratory Data Analysis (EDA)
+- Data cleaning and preprocessing
+- Feature engineering
+- Machine Learning model training
+- Model evaluation and comparison
+- Trained model serialization using Joblib
+- Interactive prediction interface using Streamlit
+- Cloud deployment using Streamlit Community Cloud
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Programming language |
+| Pandas | Data manipulation |
+| NumPy | Numerical operations |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Scikit-learn | Machine Learning |
+| Joblib | Model serialization |
+| Streamlit | Web application |
+| Jupyter Notebook | Model development |
+| Git & GitHub | Version control |
+
+## 📂 Project Structure
 
 ```text
 03-Health-Insurance-Premium-Prediction/
+│
 ├── app/
-│   └── app.py                  # Streamlit prediction interface
+│   ├── app.py
+│   └── requirements.txt
+│
 ├── dataset/
-│   └── health_insurance_premium.csv
-├── models/                     # Created after training
+│   ├── health_insurance_premium.csv
+│   └── processed/
+│       ├── health_insurance_feature_engineered.csv
+│       └── model_predictions.csv
+│
+├── models/
+│   └── health_insurance_best_model_bundle.pkl
+│
 ├── notebooks/
-│   └── 01_eda_and_modeling.ipynb
-├── outputs/                    # Evaluation report and plots
+│   ├── 01_data_understanding.ipynb
+│   ├── 02_data_cleaning_eda.ipynb
+│   ├── 03_feature_engineering.ipynb
+│   ├── 04_model_training.ipynb
+│   └── 05_model_evaluation.ipynb
+│
 ├── src/
-│   └── train.py                # Preprocessing, model comparison, save pipeline
+│   └── train.py
+│
 ├── .gitignore
 ├── README.md
 └── requirements.txt
 ```
 
-## 1. Setup (Windows PowerShell)
+## 📊 Machine Learning Workflow
 
-Open the project folder in VS Code or PyCharm, then run:
+1. Data Understanding
+2. Exploratory Data Analysis
+3. Data Cleaning and Preprocessing
+4. Feature Engineering
+5. Model Training
+6. Model Evaluation
+7. Best Model Saving
+8. Streamlit Deployment
+
+## 📈 Model Evaluation
+
+The project includes model evaluation and comparison using:
+
+- **MAE:** Mean Absolute Error
+- **RMSE:** Root Mean Squared Error
+- **R² Score:** Measures the proportion of target variance explained by the model.
+
+These metrics help evaluate and compare model performance.
+
+## ⚙️ Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/adityakoli0109-web/AI-ML-Mini-Projects.git
+```
+
+### 2. Navigate to the project
+
+```bash
+cd AI-ML-Mini-Projects/03-Health-Insurance-Premium-Prediction
+```
+
+### 3. Create a virtual environment
+
+```bash
+py -3.11 -m venv .venv
+```
+
+### 4. Activate the environment
 
 ```powershell
-py -3.11 -m venv .venv
 .\.venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
+```
+
+### 5. Install dependencies
+
+```bash
 pip install -r requirements.txt
 ```
 
-If PowerShell blocks activation, run this once in the same terminal:
+## ▶️ Run the Application
 
-```powershell
-Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
-```
+Start the Streamlit application:
 
-## 2. Train and compare models
-
-From the project root:
-
-```powershell
-python src/train.py
-```
-
-The script:
-- Loads and validates the dataset.
-- Separates input features from the target (`annual_premium`).
-- Uses a preprocessing pipeline for numeric and categorical columns.
-- Compares Linear Regression, Random Forest and Gradient Boosting.
-- Reports MAE, RMSE and R² on a held-out test set.
-- Saves the best full preprocessing + model pipeline to `models/best_model.joblib`.
-- Saves metrics to `outputs/model_metrics.csv` and a feature-importance chart when supported.
-
-## 3. Run the Streamlit app
-
-Train the model first, then run:
-
-```powershell
+```bash
 streamlit run app/app.py
 ```
 
-Enter customer and plan details. The app displays the estimated annual premium and monthly equivalent. The monthly amount is simply annual premium divided by 12; actual insurer installment schedules may differ.
+Open the local URL displayed in your terminal.
 
-## Features used
+## 🌐 Deployment
 
-- `age`: age in years
-- `sex`: category used in this synthetic teaching dataset
-- `bmi`: body mass index
-- `children`: number of dependents/children
-- `smoker`: smoking status
-- `region`: broad illustrative region
-- `coverage`: basic, standard or premium
-- `plan_type`: individual or family
+The application is deployed using **Streamlit Community Cloud**.
 
-Target:
-- `annual_premium`: illustrative annual premium amount in INR
+Live Application:
 
-`monthly_premium` is included for exploration but is not used as an input feature.
+https://health-insurance-premium-predictors.streamlit.app/
 
-## Evaluation
+## 📸 Application Screenshots
 
-- **MAE:** average absolute prediction error, in INR.
-- **RMSE:** penalizes larger errors more strongly, in INR.
-- **R²:** proportion of target variation explained by the model (not an accuracy percentage).
+Screenshots will be added here:
 
-Use the test-set metrics to compare models. Do not claim a model is production-ready based on this synthetic dataset.
+<!-- Add your screenshots inside a screenshots folder -->
 
-## Suggested improvements
+## 🔮 Future Improvements
 
-1. Replace the synthetic data with a properly licensed real dataset.
-2. Check data quality, missing values, outliers and leakage.
-3. Add cross-validation and hyperparameter tuning.
-4. Add model explainability (for example, permutation importance or SHAP).
-5. Add tests, model versioning and input validation.
-6. Evaluate fairness and compliance before any real insurance use.
+- Hyperparameter tuning
+- Cross-validation
+- Model explainability using SHAP
+- Improved model validation
+- Automated testing
+- Model versioning
+- Integration with a properly licensed real-world dataset
 
-## Git commands
+## 👨‍💻 Author
 
-```powershell
-git add .
-git commit -m "Add health insurance premium prediction project"
-git push
-```
+**Aditya Koli**
+
+- GitHub: [adityakoli0109-web](https://github.com/adityakoli0109-web)
+- Project Repository: [AI-ML-Mini-Projects](https://github.com/adityakoli0109-web/AI-ML-Mini-Projects)
+- Live Demo: [Health Insurance Premium Predictor](https://health-insurance-premium-predictors.streamlit.app/)
+
+---
+
+⭐ If you find this project useful, consider giving the repository a star.
+
+**Built as a Machine Learning learning project.**
