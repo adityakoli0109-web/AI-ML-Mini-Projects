@@ -5,15 +5,6 @@ A Machine Learning project that predicts illustrative health insurance premiums 
 This project demonstrates the complete Machine Learning workflow, including data understanding, exploratory data analysis, data cleaning, feature engineering, model training, evaluation and deployment using Streamlit.
 
 > **Disclaimer:** This project uses synthetic educational data. Predictions are illustrative estimates only and must not be considered actual insurance quotes, financial advice, medical advice or real-world underwriting decisions.
-
-## 🚀 Live Demo
-
-**Try the deployed application:**
-
-[Health Insurance Premium Predictor](https://health-insurance-premium-predictors.streamlit.app/)
-
-Explore the application by entering customer and insurance plan information to generate an estimated premium.
-
 ## 📸 Application Screenshot
 
 ![Health Insurance Premium Prediction](screenshots/app-prediction.png)
