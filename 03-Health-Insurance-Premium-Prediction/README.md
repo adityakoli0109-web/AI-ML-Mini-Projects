@@ -14,6 +14,12 @@ This project demonstrates the complete Machine Learning workflow, including data
 
 Explore the application by entering customer and insurance plan information to generate an estimated premium.
 
+## 📸 Application Screenshot
+
+![Health Insurance Premium Prediction](screenshots/app-prediction.png)
+
+**Live Demo:** https://health-insurance-premium-predictors.streamlit.app/
+
 ## ✨ Project Features
 
 - Exploratory Data Analysis (EDA)
